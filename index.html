@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Natal</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header>
+        <h1>Feliz Natal!</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cartinha">Cartinha para o Papai Noel</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Bem-vindo ao nosso site natalino!</h2>
+        <p>Aqui você pode escrever sua cartinha para o Papai Noel e conhecer mais sobre nossa missão de espalhar o espírito natalino.</p>
+    </section>
+
+    <section id="cartinha">
+        <h2>Cartinha para o Papai Noel</h2>
+        <form id="cartinha-form">
+            <label for="nome">Seu nome:</label><br />
+            <input type="text" id="nome" name="nome" required /><br /><br />
+
+            <label for="cartinha-texto">Escreva sua cartinha:</label><br />
+            <textarea id="cartinha-texto" name="cartinha-texto" rows="10" cols="50" placeholder="Querido Papai Noel, ..." required></textarea><br /><br />
+
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="resposta"></div>
+    </section>
+
+    <section id="quem-somos">
+        <h2>Quem Somos</h2>
+        <p>Somos uma equipe apaixonada pelo Natal, dedicada a espalhar alegria e magia natalina para todos.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Você pode nos encontrar nas redes sociais ou enviar um e-mail para jean.luca.santo@escola.pr.gov.br</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Site Natalino. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/arquivo.js"></script>
+</body>
+</html>
+
